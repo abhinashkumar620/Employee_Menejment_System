@@ -1,0 +1,174 @@
+/* Main Section */
+.main-section-learning {
+    width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  width: 100vw;
+  background: linear-gradient(
+    318deg,
+    rgba(52, 60, 101, 0.226) 0%,
+    rgba(135, 112, 62, 0.582) 98%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+/* Hero Text Section */
+.main-content-dev {
+  width: 100%;
+  max-width: 1000px;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 1rem;
+   margin-top: 7rem;
+}
+
+.main-content-dev .text-content {
+  max-width: 800px;
+}
+
+.main-content-dev h2 {
+  font-size: 2.5rem;
+  color: #090909;
+  margin-bottom: 1rem;
+}
+
+.main-content-dev p {
+  font-size: 1.2rem;
+  color: #111010;
+  line-height: 1.6;
+}
+.h2-cont h2{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+/* Form Container */
+.form-container-page {
+  width: 80%;
+  max-width: 700px;
+  background-color: #b4b2b2bc;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.349);
+}
+
+.form-container-page h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #222;
+}
+
+.form-container-page form > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.form-container-page label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.form-container-page input,
+.form-container-page select,
+.form-container-page textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.form-container-page input:focus,
+.form-container-page select:focus,
+.form-container-page textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.form-container-page textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Button Style */
+.form-submit-button {
+  margin-top: 1rem;
+  background-color: #007bff;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-submit-button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-content-dev {
+    min-height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .main-content-dev h2 {
+    font-size: 2rem;
+  }
+
+  .main-content-dev p {
+    font-size: 1rem;
+  }
+
+  .form-container-page {
+    width: 95%;
+    padding: 1.5rem;
+  }
+  .h2-cont h2{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+}
+
+@media (max-width: 480px) {
+  .main-content-dev h2 {
+    font-size: 1.5rem;
+  }
+
+  .main-content-dev p {
+    font-size: 0.95rem;
+  }
+
+  .form-submit-button {
+    font-size: 1rem;
+    padding: 0.7rem;
+  }
+  .h2-cont h2{
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+}
